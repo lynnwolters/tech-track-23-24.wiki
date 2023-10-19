@@ -15,3 +15,6 @@
 
 **Oefening 1** (data in een table stoppen / genereren)
 <img width="1296" alt="Scherm­afbeelding 2023-10-19 om 12 30 43" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/132b19da-17c7-4467-9ce1-f2bc2a6d5ad1">
+
+**Oefening 2** (data normaliseren en in table stoppen)
+<img width="1413" alt="Scherm­afbeelding 2023-10-19 om 17 41 21" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/0cb06e2b-1ddc-46b3-9fe0-4b8af5f4face">
