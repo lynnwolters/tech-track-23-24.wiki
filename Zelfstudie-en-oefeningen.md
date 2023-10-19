@@ -10,3 +10,8 @@
 
 **Oefening 3** (alle name objecten in mixedArray met een hoofdletter laten beginnen, alle age objecten naar numbers converteren en alle work objecten weghalen)
 <img width="1170" alt="Scherm­afbeelding 2023-10-18 om 14 42 26" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/4ffedc6c-eb0f-412d-aa3b-bb3eb79da8cf">
+
+## Oefeningen donderdag
+
+**Oefening 1** (data in een table stoppen / genereren)
+<img width="1296" alt="Scherm­afbeelding 2023-10-19 om 12 30 43" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/132b19da-17c7-4467-9ce1-f2bc2a6d5ad1">
