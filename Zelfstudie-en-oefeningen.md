@@ -22,5 +22,5 @@
 ## Oefeningen vrijdag
 
 **Oefening 1** (emoij natekenen met svg)
-<img width="1374" alt="Scherm­afbeelding 2023-10-20 om 16 53 11" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/421d0227-2e93-44f3-ae86-8d6124aae11d">
 https://codepen.io/lynnwolters/pen/poGzOVm
+<img width="1374" alt="Scherm­afbeelding 2023-10-20 om 16 53 11" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/421d0227-2e93-44f3-ae86-8d6124aae11d">
