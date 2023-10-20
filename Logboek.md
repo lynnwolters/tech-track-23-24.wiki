@@ -1,1 +1,3 @@
 # Week 1
+
+In de eerste week heb ik verschillende opdrachten uitgevoerd die betrekking hebben op het visueel weergeven van data in code. Ik heb geleerd hoe ik data in een tabel kan genereren, hoe ik data kan opruimen en hoe ik data visueel kan presenteren middels SVG. Naast het leren van deze nieuwe vaardigheden, was deze week ook als een heropfrissing van mijn kennis van JavaScript. Het was een tijdje geleden dat ik JavaScript had geschreven, en door deze oefeningen te doen, heb ik mijn kennis weer wat opgefrist.
