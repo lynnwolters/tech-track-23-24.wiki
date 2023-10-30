@@ -54,17 +54,22 @@ Zoals ik hierboven al beschreven had, heb ik een onderzoek gevonden dat goed bij
 
 **Datavisualisaties inspiratie voor onderwerp**
 
-Mijn grootste inspiratiebron is toch wel The Pudding. Ik vind het super gaaf hoe ze door middel van scrollytelling een verhaal vertellen. Het is interessant, actueel, grappig en een lust voor het oog met al die animaties en illustraties. Mijn doel is om dit te implementeren in mijn eindopdracht omdat het iets is wat ik graag wil leren. Ik heb het dan met name over een boodschap succesvol overbrengen (storytelling), de boodschap goed kunnen ontwerpen (visual design), interactiviteit kunnen toepassen waar het nodig is (motion design) en werken met data (front-end development). Enkele voorbeelden die tof zijn voor mijn project zijn:
+Mijn grootste inspiratiebron is toch wel The Pudding. Ik vind het super gaaf hoe ze door middel van scrollytelling een verhaal vertellen. Het is interessant, actueel, grappig en een lust voor het oog met al die animaties en illustraties. Mijn doel is om dit te implementeren in mijn eindopdracht omdat het iets is wat ik graag wil leren. Ik heb het dan met name over een boodschap succesvol overbrengen (storytelling), de boodschap goed kunnen ontwerpen (visual design), interactiviteit kunnen toepassen waar het nodig is (motion design) en werken met data (front-end development). 
+
+Enkele voorbeelden die tof zijn voor mijn project:
 
 - https://pudding.cool/2023/07/songwriters/
 - https://pudding.cool/2018/08/pockets/
 - https://pudding.cool/2022/11/upward-mobility/
 
-Elementen die vaak voorkomen in deze voorbeelden zijn:
+Elementen die vaak voorkomen in deze voorbeelden:
 
 - Interactieve datavisualisaties
 - Eigen branding
 - On scroll elementen
 - Gepinde elementen die even blijven staan
 - Elementen die verschuiven in beeld
+- Veel visuele elementen
 - Opbouw artikel: inleiding verhaal, verhaal, conclusie, credits, bronnen
+
+Al deze elementen versterken de kracht van het vertellen van een verhaal. Dit omdat je niet wordt overrompeld met veel tekst, je op eigen tempo erdoorheen kan scrollen en er veel visuele items zijn die het verhaal duidelijk maken. Ik wil bij het ontwerpen graag rekening houden dat elk element, interactie of animatie een doel heeft.
