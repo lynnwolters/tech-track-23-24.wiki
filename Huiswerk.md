@@ -29,7 +29,7 @@ https://codepen.io/lynnwolters/pen/poGzOVm
 
 ## Opdrachten dinsdag
 
-**Onderzoek naar mogelijke onderwerpen**
+**Onderwerp**
 
 Onderwerpen die ik op het moment interessant vind:
 - Online veiligheid
@@ -41,8 +41,8 @@ Het onderwerp dat ik heb gekozen is online veiligheid. Dit omdat ik al jaren ge�
 
 Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij interessante resultaten uit het onderzoek één voor één worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van https://laatjeniethackmaken.nl/ gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen en het is erg up-to-date / betrouwbaar.
 
-**Gevonden datasets**
+**Gevonden datasets voor onderwerp**
 
 Zoals ik hierboven al beschreven had, heb ik een onderzoek gevonden dat goed bij mijn onderwerp past. Het onderzoek is in 2022 door het CBS gepubliceerd, erg actueel en betrouwbaar. Op deze manier kan ik iets neer gaan zetten wat straks grotendeels klopt! In het onderzoek staan twee thema's centraal: online veiligheid en online criminaliteit. Over beide thema's zijn verschillende datasets verkrijgbaar waardoor ik een uitgebreid en compleet verhaal kan vertellen. De datasets gaan over internetgebruik, discriminatie, hacken, oplichting, fraude etc. 
 
-**Een lijst van interessante datasets en waarom**
+**Een lijst van interessante datasets en waarom voor mijn onderwerp**
