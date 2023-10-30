@@ -37,9 +37,6 @@ Onderwerpen die ik op het moment interessant vind:
 - Studieschuld
 - Verkiezingen 2023
 
-Gekozen onderwerp:
-- Online veiligheid
-
 **Your findings in terms of (possible) datasets**
 
 **A listing of interesting visualizations and why these caught your eye**
