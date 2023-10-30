@@ -37,10 +37,13 @@ Onderwerpen die ik op het moment interessant vind:
 - Studieschuld
 - Verkiezingen 2023
 
-Het onderwerp dat ik heb gekozen is online veiligheid. Dit omdat ik al jaren geïnteresseerd ben hierin en ik graag een artikel wil maken waarbij ik mensen kan wakker schudden over de gevaren van de online wereld en hoe ze zich daar tegen kunnen beschermen. Daarnaast kwam ik een uitgebreide dataset tegen dat perfect bij mijn onderwerp past: https://www.cbs.nl/nl-nl/publicatie/2023/19/online-veiligheid-en-criminaliteit-2022. De laatste reden dat ik voor dit onderwerp heb gekozen is omdat ik bij de andere onderwerpen geen goede datasets kon vinden / geen toffe ideeën had.
+Het onderwerp dat ik heb gekozen is online veiligheid. Dit omdat ik al jaren geïnteresseerd ben hierin en ik graag een artikel wil maken waarbij ik mensen kan wakker schudden over de gevaren van de online wereld en hoe ze zich daar tegen kunnen beschermen. Daarnaast kwam ik een uitgebreid onderzoek tegen dat perfect bij mijn onderwerp past: https://www.cbs.nl/nl-nl/publicatie/2023/19/online-veiligheid-en-criminaliteit-2022. De laatste reden dat ik voor dit onderwerp heb gekozen is omdat ik bij de andere onderwerpen geen goede datasets kon vinden / geen toffe ideeën had.
 
-Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij interessante resultaten uit de dataset één voor één worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van https://laatjeniethackmaken.nl/ gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen en het is erg up-to-date / betrouwbaar.
+Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij interessante resultaten uit het onderzoek één voor één worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van https://laatjeniethackmaken.nl/ gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen en het is erg up-to-date / betrouwbaar.
 
 **Your findings in terms of (possible) datasets**
 
+Zoals ik hierboven al beschreven had, heb ik een onderzoek gevonden dat goed bij mijn onderwerp past. Het onderzoek is in 2022 door het CBS gepubliceerd, erg actueel en betrouwbaar. Op deze manier kan ik iets neer gaan zetten wat straks grotendeels klopt! In het onderzoek staan twee thema's centraal: online veiligheid en online criminaliteit. Over beide thema's zijn verschillende datasets verkrijgbaar waardoor ik een uitgebreid en compleet verhaal kan vertellen. De datasets gaan over internetgebruik, discriminatie, hacken, oplichting, fraude etc. 
+
 **A listing of interesting visualizations and why these caught your eye**
+
