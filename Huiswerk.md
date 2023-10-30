@@ -39,7 +39,7 @@ Onderwerpen die ik op het moment interessant vind:
 
 Het onderwerp dat ik heb gekozen is online veiligheid. Dit omdat ik al jaren geïnteresseerd ben hierin en ik graag een artikel wil maken waarbij ik mensen kan wakker schudden over de gevaren van de online wereld en hoe ze zich daar tegen kunnen beschermen. Daarnaast kwam ik een uitgebreide dataset tegen dat perfect bij mijn onderwerp past: (https://www.cbs.nl/nl-nl/publicatie/2023/19/online-veiligheid-en-criminaliteit-2022). De laatste reden dat ik voor dit onderwerp heb gekozen is omdat ik bij de andere onderwerpen geen goede datasets kon vinden / geen toffe ideeën had.
 
-Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij de resultaten uit de dataset een voor een worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van laatjeniethackmaken.nl gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen.
+Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij interessante resultaten uit de dataset één voor één worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van https://laatjeniethackmaken.nl/ gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen en het is erg up-to-date / betrouwbaar.
 
 **Your findings in terms of (possible) datasets**
 
