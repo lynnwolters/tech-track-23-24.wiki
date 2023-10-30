@@ -1,1 +1,1 @@
-In deze wiki lees je alles over het proces van de interactieve datavisualisatie: onderwerp, onderzoek, concept, visualisatie van concept, iteraties, de ontwikkeling etc... Daarnaast vindt je hier het logboek en de zelfstudie / oefeningen die ik heb gemaakt.
+In deze wiki lees je alles over het proces van de interactieve datavisualisatie: onderwerp, onderzoek, concept, visualisatie van concept, iteraties, de ontwikkeling etc... Daarnaast vindt je hier het logboek en huiswerk dat ik heb gemaakt.
