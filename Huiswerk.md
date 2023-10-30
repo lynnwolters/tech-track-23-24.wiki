@@ -53,3 +53,18 @@ https://www.cbs.nl/nl-nl/publicatie/2023/19/online-veiligheid-en-criminaliteit-2
 Zoals ik hierboven al beschreven had, heb ik een onderzoek gevonden dat goed bij mijn onderwerp past. Het onderzoek is in 2022 door het CBS gepubliceerd, erg actueel en betrouwbaar. Op deze manier kan ik iets neer gaan zetten wat straks grotendeels klopt! In het onderzoek staan twee thema's centraal: online veiligheid en online criminaliteit. Over beide thema's zijn verschillende datasets verkrijgbaar waardoor ik een uitgebreid en compleet verhaal kan vertellen. De datasets gaan over internetgebruik, discriminatie, hacken, oplichting, fraude etc. 
 
 **Datavisualisaties inspiratie voor onderwerp**
+
+Mijn grootste inspiratiebron is toch wel The Pudding. Ik vind het super gaaf hoe ze door middel van scrollytelling een verhaal vertellen. Het is interessant, actueel, grappig en een lust voor het oog met al die animaties en illustraties. Mijn doel is om dit te implementeren in mijn eindopdracht omdat het iets is wat ik graag wil leren. Ik heb het dan met name over een boodschap succesvol overbrengen (storytelling), de boodschap goed kunnen ontwerpen (visual design), interactiviteit kunnen toepassen waar het nodig is (motion design) en werken met data (front-end development). Enkele voorbeelden die tof zijn voor mijn project zijn:
+
+- https://pudding.cool/2023/07/songwriters/
+- https://pudding.cool/2018/08/pockets/
+- https://pudding.cool/2022/11/upward-mobility/
+
+Elementen die vaak voorkomen in deze voorbeelden zijn:
+
+- Interactieve datavisualisaties
+- Eigen branding
+- On scroll elementen
+- Gepinde elementen die even blijven staan
+- Elementen die verschuiven in beeld
+- Opbouw artikel: inleiding verhaal, verhaal, conclusie, credits, bronnen
