@@ -45,4 +45,4 @@ Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwi
 
 Zoals ik hierboven al beschreven had, heb ik een onderzoek gevonden dat goed bij mijn onderwerp past. Het onderzoek is in 2022 door het CBS gepubliceerd, erg actueel en betrouwbaar. Op deze manier kan ik iets neer gaan zetten wat straks grotendeels klopt! In het onderzoek staan twee thema's centraal: online veiligheid en online criminaliteit. Over beide thema's zijn verschillende datasets verkrijgbaar waardoor ik een uitgebreid en compleet verhaal kan vertellen. De datasets gaan over internetgebruik, discriminatie, hacken, oplichting, fraude etc. 
 
-**Een lijst van interessante datasets en waarom voor mijn onderwerp**
+**Een lijst van interessante datasets voor mijn onderwerp**
