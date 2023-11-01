@@ -73,3 +73,41 @@ Elementen die vaak voorkomen in deze voorbeelden:
 - Opbouw artikel: inleiding verhaal, verhaal, conclusie, credits, bronnen
 
 Al deze elementen versterken de kracht van het vertellen van een verhaal. Dit omdat je niet wordt overrompeld met veel tekst, je op eigen tempo erdoorheen kan scrollen en er veel visuele items zijn die het verhaal duidelijk maken. Ik wil bij het ontwerpen graag rekening houden dat elk element, interactie of animatie een doel heeft.
+
+**Oriëntatie eindopdracht**
+
+Wat wil ik vertellen?
+
+- Inleiding (onderzoek CBS, respondenten, inhoud van artikel)
+- Gevaren laten zien (welke gevaren er zijn, hoevaak het voorkomt, groepen laten zien, video)
+- Wat de gevolgen van deze gevaren zijn (gevolgen laten zien)
+- Wat de oorzaak van deze gevaren zijn (laten zien waarom groepen in de gevaren komen)
+- Wat je tegen deze gevaren kan doen (laat je niet hack maken tips)
+
+Welke data heb ik hiervoor nodig?
+
+_Gevaren laten zien _
+
+- Slachtofferschap online oplichting en fraude
+- Overige details over online oplichting en fraude
+- Slachtofferschap hacken
+- Overige details over hacken
+- Slachtofferschap online bedreiging en intimidatie
+- Slachtofferschap online criminaliteit 
+
+_Wat de gevolgen van deze gevaren zijn_
+
+- Gevolgen, melding, en aangifte van online oplichting en fraude 
+- Gevolgen, melding, aangifte van hacken
+- Gevolgen, melding, aangifte online bedreiging en intimidatie
+- Gevolgen, melding en aangifte van online criminaliteit
+
+_Wat de oorzaak van deze gevaren zijn_
+
+- Bereidheid om persoonlijke informatie online door te geven
+- KopieIDApp
+- Bescherming van persoonlijke gegevens op internet
+- Kennis van internetveiligheid
+- Bezorgdheid over internetveiligheid
+- Beveiligingsmaatregelen
+- Reden geen beveiligingsmaatregelen genomen
