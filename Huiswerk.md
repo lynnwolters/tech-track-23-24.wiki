@@ -86,7 +86,7 @@ Wat wil ik vertellen?
 
 Welke data heb ik hiervoor nodig?
 
-_Gevaren laten zien _
+_Gevaren laten zien_
 
 - Slachtofferschap online oplichting en fraude
 - Overige details over online oplichting en fraude
