@@ -122,3 +122,10 @@ _Wat de oorzaak van deze gevaren zijn_
 
 <img width="1329" alt="Scherm­afbeelding 2023-11-01 om 01 15 54" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/4a8c7d62-24e1-4a0a-be5a-1b54d69949ba">
 
+**Inspiratie voor branding**
+
+![moodboard](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/a5037f83-55b7-460e-a0ac-35a2fbcaa640)
+
+**Styleguide**
+
+![styleguide](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/475c1c07-4865-4461-8fc3-8f7f554bb3ea)
