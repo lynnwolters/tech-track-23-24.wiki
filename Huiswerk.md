@@ -42,10 +42,6 @@ Gekozen onderwerp:
 
 Het onderwerp dat ik heb gekozen is online veiligheid. Dit omdat ik al jaren geïnteresseerd ben hierin en ik graag een artikel wil maken waarbij ik mensen kan wakker schudden over de gevaren van de online wereld en hoe ze zich daar tegen kunnen beschermen. Daarnaast kwam ik een uitgebreid onderzoek tegen dat perfect bij mijn onderwerp past: https://www.cbs.nl/nl-nl/publicatie/2023/19/online-veiligheid-en-criminaliteit-2022. De laatste reden dat ik voor dit onderwerp heb gekozen is omdat ik bij de andere onderwerpen geen goede datasets kon vinden / geen toffe ideeën had.
 
-Idee:
-
-Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij interessante resultaten uit het onderzoek één voor één worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van https://laatjeniethackmaken.nl/ gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen en het is erg up-to-date / betrouwbaar.
-
 **Bijpassende dataset onderwerp**
 
 https://www.cbs.nl/nl-nl/publicatie/2023/19/online-veiligheid-en-criminaliteit-2022
@@ -73,6 +69,10 @@ Elementen die vaak voorkomen in deze voorbeelden:
 - Opbouw artikel: inleiding verhaal, verhaal, conclusie, credits, bronnen
 
 Al deze elementen versterken de kracht van het vertellen van een verhaal. Dit omdat je niet wordt overrompeld met veel tekst, je op eigen tempo erdoorheen kan scrollen en er veel visuele items zijn die het verhaal duidelijk maken. Ik wil bij het ontwerpen graag rekening houden dat elk element, interactie of animatie een doel heeft.
+
+**Idee**
+
+Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij interessante resultaten uit het onderzoek één voor één worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van https://laatjeniethackmaken.nl/ gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen en het is erg up-to-date / betrouwbaar.
 
 **Oriëntatie eindopdracht**
 
@@ -122,10 +122,10 @@ _Wat de oorzaak van deze gevaren zijn_
 
 <img width="1329" alt="Scherm­afbeelding 2023-11-01 om 01 15 54" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/4a8c7d62-24e1-4a0a-be5a-1b54d69949ba">
 
-**Inspiratie voor branding**
+Inspiratie voor branding
 
 ![moodboard](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/a5037f83-55b7-460e-a0ac-35a2fbcaa640)
 
-**Styleguide**
+Styleguide
 
 ![styleguide](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/475c1c07-4865-4461-8fc3-8f7f554bb3ea)
