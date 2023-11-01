@@ -95,12 +95,16 @@ _Gevaren laten zien_
 - Slachtofferschap online bedreiging en intimidatie
 - Slachtofferschap online criminaliteit 
 
+<img width="1330" alt="Scherm­afbeelding 2023-11-01 om 01 15 13" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/afc7123e-1fae-4a53-84c1-7874069721bb">
+
 _Wat de gevolgen van deze gevaren zijn_
 
 - Gevolgen, melding, en aangifte van online oplichting en fraude 
 - Gevolgen, melding, aangifte van hacken
 - Gevolgen, melding, aangifte online bedreiging en intimidatie
 - Gevolgen, melding en aangifte van online criminaliteit
+
+<img width="1329" alt="Scherm­afbeelding 2023-11-01 om 01 15 36" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/783b6985-58b7-4657-9356-081dfbfd0865">
 
 _Wat de oorzaak van deze gevaren zijn_
 
@@ -111,3 +115,6 @@ _Wat de oorzaak van deze gevaren zijn_
 - Bezorgdheid over internetveiligheid
 - Beveiligingsmaatregelen
 - Reden geen beveiligingsmaatregelen genomen
+
+<img width="1329" alt="Scherm­afbeelding 2023-11-01 om 01 15 54" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/4a8c7d62-24e1-4a0a-be5a-1b54d69949ba">
+
