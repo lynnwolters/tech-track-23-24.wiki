@@ -97,6 +97,10 @@ _Gevaren laten zien_
 
 <img width="1330" alt="Scherm­afbeelding 2023-11-01 om 01 15 13" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/afc7123e-1fae-4a53-84c1-7874069721bb">
 
+
+***
+
+
 _Wat de gevolgen van deze gevaren zijn_
 
 - Gevolgen, melding, en aangifte van online oplichting en fraude 
