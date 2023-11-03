@@ -131,3 +131,17 @@ Inspiratie voor branding
 Styleguide
 
 ![styleguide](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/475c1c07-4865-4461-8fc3-8f7f554bb3ea)
+
+## Opdrachten donderdag
+
+**Concept**
+
+[concept-lynnwolters.pdf](https://github.com/lynnwolters/tech-track-23-24/files/13255024/concept-lynnwolters.pdf)
+
+**Grafieken**
+
+![sunburst diagram](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/445301a7-8b3d-48cd-aa9c-4fb1e9e19325)
+![stacked bar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/223fc438-a2ba-4763-851d-c64c4741af2c)
+![radar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/a99c9178-e4ac-4623-99e1-57881feaa496)
+
+
