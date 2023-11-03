@@ -136,7 +136,11 @@ Styleguide
 
 **Concept (goedgekeurd)**
 
+***
+
 <img width="841" alt="Scherm­afbeelding 2023-11-03 om 23 09 34" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/2e0e1b79-405b-4868-9320-259608af5128">
+
+***
 
 **Geplotte grafieken**
 
