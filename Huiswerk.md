@@ -147,36 +147,47 @@ Styleguide
 Grafiek 1: Gevaren laten zien
 
 __Soort grafiek_
+
 Sunburst diagram_
 
-_Beschrijving _
+_Beschrijving_
+
 Grafiek van totaal slachtofferschap online criminaliteit 2022 waarbij duidelijk wordt welk deel (online oplichting / fraude, hacken of online bedreiging / intimidatie) is daarvan, vervolgens interactief maken door in te zoomen op de delen, welke onderdelen horen bij hacken bijvoorbeeld.
 
 _Welke data heb ik nodig?_
+
 - Totaal slachtofferschap online criminaliteit en online oplichting / fraude, hacken en online bedreiging / intimidatie (kwantitatief, ordinaal)
 - Totaal bijhorende delen online oplichting / fraude: aankoopfraude, fraude betalingsverkeer, identiteitsfraude en phising (kwantitatief, ordinaal)
 - Totaal bijhorende delen hacken: apparaat en account (kwantitatief, ordinaal)
 - Totaal bijhorende delen online intimidatie / bedreiging: online bedreiging, online pesten, online stalken, shametexting (kwantitatief, ordinaal)
 
 _Stappen opbouw_
+
 1. Eerste cirkel is totaal slachtofferschap online criminaliteit 2022 opgedeeld in delen (online oplichting / fraude, hacken of online bedreiging / intimidatie)
 2. Tweede cirkel is de delen (online oplichting / fraude, hacken of online bedreiging / intimidatie) opgesplitst in de bijhorende delen
 3. Daarna toelichten details van oplichting / fraude en hacken door on hover, pop-up, on scroll of nog een cirkel
 
 _Animatie / interactie_ 
+
 On scroll wordt eerst eerste cirkel opgelicht en toegelicht daarna het de tweede cirkel enz.
 
 **Geplotte grafieken**
 
 Dit zijn niet de definitieve grafieken /  kleuren! Puur om te kijken of mijn idee werkt.
 
+_Sunburst diagram_
+
 ![sunburst diagram](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/445301a7-8b3d-48cd-aa9c-4fb1e9e19325)
 
 ***
 
+_Stacked bar chart_
+
 ![stacked bar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/223fc438-a2ba-4763-851d-c64c4741af2c)
 
 ***
+
+_Radar chart_
 
 ![radar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/a99c9178-e4ac-4623-99e1-57881feaa496)
 
