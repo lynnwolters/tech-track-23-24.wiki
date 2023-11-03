@@ -1,5 +1,3 @@
-# Week 2
-
 ## Opdrachten dinsdag
 
 **Onderwerp eindopdracht**
