@@ -101,6 +101,8 @@ Styleguide
 
 ![styleguide](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/475c1c07-4865-4461-8fc3-8f7f554bb3ea)
 
+***
+
 # Opdrachten donderdag
 
 ***
@@ -188,3 +190,5 @@ _Stacked bar chart_
 _Radar chart_
 
 ![radar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/a99c9178-e4ac-4623-99e1-57881feaa496)
+
+***
