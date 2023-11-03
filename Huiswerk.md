@@ -148,7 +148,7 @@ Grafiek 1: Gevaren laten zien
 
 _Soort grafiek_
 
-_Sunburst diagram_
+Sunburst diagram
 
 _Beschrijving_
 
