@@ -139,10 +139,17 @@ Styleguide
 <img width="841" alt="Scherm­afbeelding 2023-11-03 om 23 09 34" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/2e0e1b79-405b-4868-9320-259608af5128">
 
 **Geplotte grafieken**
+
 Dit zijn niet de definitieve grafieken /  kleuren! Puur om te kijken of mijn idee werkt.
 
 ![sunburst diagram](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/445301a7-8b3d-48cd-aa9c-4fb1e9e19325)
+
+***
+
 ![stacked bar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/223fc438-a2ba-4763-851d-c64c4741af2c)
+
+***
+
 ![radar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/a99c9178-e4ac-4623-99e1-57881feaa496)
 
 
