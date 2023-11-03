@@ -171,6 +171,8 @@ _Animatie / interactie:_
 
 On scroll wordt eerst eerste cirkel opgelicht en toegelicht, daarna de tweede cirkel enz.
 
+***
+
 Grafiek 2: Wat de gevolgen van deze gevaren zijn
 
 _Soort grafiek:_
@@ -178,13 +180,33 @@ _Soort grafiek:_
 Stacked bar chart
 
 _Beschrijving:_
+
 Grafiek van de gevolgen per deel (oplichting / fraude, hacken en bedreiging / intimidatie), vervolgens interactief maken door in te zoomen op delen.
 
 _Welke data heb ik nodig?_
+
 - Gevolgen online criminaliteit (kwantitatief, ordinaal)
 - Gevolgen oplichting en fraude (kwantitatief, ordinaal)
 - Gevolgen hacken (kwantitatief, ordinaal)
 - Gevolgen bedreiging en intimidatie (kwantitatief, ordinaal)
+
+***
+
+Grafiek 3: Wat de oorzaak van deze gevaren zijn
+
+_Soort grafiek:_
+
+Radial chart
+
+_Beschrijving:_
+
+Grafiek van beveiligingsmaatregelen en waarom geen beveiligingsmaatregelen genomen.
+
+_Welke data heb ik nodig?_
+
+- Reden geen beveiligingsmaatregelen genomen
+
+***
 
 **Geplotte grafieken**
 
