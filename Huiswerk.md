@@ -146,9 +146,9 @@ Styleguide
 
 Grafiek 1: Gevaren laten zien
 
-__Soort grafiek_
+_Soort grafiek_
 
-Sunburst diagram_
+_Sunburst diagram_
 
 _Beschrijving_
 
