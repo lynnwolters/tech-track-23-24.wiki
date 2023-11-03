@@ -144,26 +144,27 @@ Styleguide
 
 **Oriëntatie grafiek**
 
-_Grafiek 1: Gevaren laten zien_
+Grafiek 1: Gevaren laten zien
 
-Soort grafiek: Sunburst diagram
+__Soort grafiek_
+Sunburst diagram_
 
-Beschrijving: Grafiek van totaal slachtofferschap online criminaliteit 2022 waarbij duidelijk wordt welk deel (online oplichting / fraude, hacken of online bedreiging / intimidatie) is daarvan, vervolgens interactief maken door in te zoomen op de delen, welke onderdelen horen bij hacken bijvoorbeeld.
+_Beschrijving _
+Grafiek van totaal slachtofferschap online criminaliteit 2022 waarbij duidelijk wordt welk deel (online oplichting / fraude, hacken of online bedreiging / intimidatie) is daarvan, vervolgens interactief maken door in te zoomen op de delen, welke onderdelen horen bij hacken bijvoorbeeld.
 
-Welke data heb ik nodig?
-
+_Welke data heb ik nodig?_
 - Totaal slachtofferschap online criminaliteit en online oplichting / fraude, hacken en online bedreiging / intimidatie (kwantitatief, ordinaal)
 - Totaal bijhorende delen online oplichting / fraude: aankoopfraude, fraude betalingsverkeer, identiteitsfraude en phising (kwantitatief, ordinaal)
 - Totaal bijhorende delen hacken: apparaat en account (kwantitatief, ordinaal)
 - Totaal bijhorende delen online intimidatie / bedreiging: online bedreiging, online pesten, online stalken, shametexting (kwantitatief, ordinaal)
 
-Stappen opbouw
-
+_Stappen opbouw_
 1. Eerste cirkel is totaal slachtofferschap online criminaliteit 2022 opgedeeld in delen (online oplichting / fraude, hacken of online bedreiging / intimidatie)
 2. Tweede cirkel is de delen (online oplichting / fraude, hacken of online bedreiging / intimidatie) opgesplitst in de bijhorende delen
 3. Daarna toelichten details van oplichting / fraude en hacken door on hover, pop-up, on scroll of nog een cirkel
 
-Animatie / interactie: On scroll wordt eerst eerste cirkel opgelicht en toegelicht daarna het de tweede cirkel enz.
+_Animatie / interactie_ 
+On scroll wordt eerst eerste cirkel opgelicht en toegelicht daarna het de tweede cirkel enz.
 
 **Geplotte grafieken**
 
