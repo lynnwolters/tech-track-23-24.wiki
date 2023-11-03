@@ -1,5 +1,3 @@
-# Week 1
-
 ## Opdrachten dinsdag
 
 **Opdracht 1** (alle objecten in de mixedArray converteren naar numbers)
