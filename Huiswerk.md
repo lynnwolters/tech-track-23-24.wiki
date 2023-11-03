@@ -146,11 +146,11 @@ Styleguide
 
 Grafiek 1: Gevaren laten zien
 
-_Soort grafiek_
+_Soort grafiek:_
 
 Sunburst diagram
 
-_Beschrijving_
+_Beschrijving:_
 
 Grafiek van totaal slachtofferschap online criminaliteit 2022 waarbij duidelijk wordt welk deel (online oplichting / fraude, hacken of online bedreiging / intimidatie) is daarvan, vervolgens interactief maken door in te zoomen op de delen, welke onderdelen horen bij hacken bijvoorbeeld.
 
@@ -161,13 +161,13 @@ _Welke data heb ik nodig?_
 - Totaal bijhorende delen hacken: apparaat en account (kwantitatief, ordinaal)
 - Totaal bijhorende delen online intimidatie / bedreiging: online bedreiging, online pesten, online stalken, shametexting (kwantitatief, ordinaal)
 
-_Stappen opbouw_
+_Stappen opbouw:_
 
 1. Eerste cirkel is totaal slachtofferschap online criminaliteit 2022 opgedeeld in delen (online oplichting / fraude, hacken of online bedreiging / intimidatie)
 2. Tweede cirkel is de delen (online oplichting / fraude, hacken of online bedreiging / intimidatie) opgesplitst in de bijhorende delen
 3. Daarna toelichten details van oplichting / fraude en hacken door on hover, pop-up, on scroll of nog een cirkel
 
-_Animatie / interactie_ 
+_Animatie / interactie:_ 
 
 On scroll wordt eerst eerste cirkel opgelicht en toegelicht daarna het de tweede cirkel enz.
 
