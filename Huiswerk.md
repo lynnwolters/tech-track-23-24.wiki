@@ -142,7 +142,7 @@ Styleguide
 
 ***
 
-**Oriëntatie grafiek**
+**Oriëntatie grafieken**
 
 Grafiek 1: Gevaren laten zien
 
