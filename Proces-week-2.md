@@ -1,5 +1,7 @@
 # Opdrachten dinsdag
 
+***
+
 **Onderwerp eindopdracht**
 
 Onderwerpen die ik op het moment interessant vind:
@@ -45,6 +47,8 @@ Al deze elementen versterken de kracht van het vertellen van een verhaal. Dit om
 
 Op dit moment heb ik als idee om een scrollytelling website te ontwerpen / ontwikkelen waarbij interessante resultaten uit het onderzoek één voor één worden toegelicht en wat je er tegen kan doen om jezelf hiervoor te beschermen. Hiervoor wil ik het artikel van https://laatjeniethackmaken.nl/ gebruiken. Ik ben bij dit artikel gekomen via mijn favoriete journalist: Daniël Verlaan. Ik gebruik het al jaren om mijn online veiligheid te beschermen en het is erg up-to-date / betrouwbaar.
 
+***
+
 **Oriëntatie eindopdracht**
 
 Wat wil ik vertellen?
@@ -68,8 +72,6 @@ _Gevaren laten zien_
 
 <img width="1330" alt="Scherm­afbeelding 2023-11-01 om 01 15 13" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/afc7123e-1fae-4a53-84c1-7874069721bb">
 
-***
-
 _Wat de gevolgen van deze gevaren zijn_
 
 - Gevolgen, melding, en aangifte van online oplichting en fraude 
@@ -78,8 +80,6 @@ _Wat de gevolgen van deze gevaren zijn_
 - Gevolgen, melding en aangifte van online criminaliteit
 
 <img width="1329" alt="Scherm­afbeelding 2023-11-01 om 01 15 36" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/783b6985-58b7-4657-9356-081dfbfd0865">
-
-***
 
 _Wat de oorzaak van deze gevaren zijn_
 
@@ -99,15 +99,19 @@ Inspiratie voor branding
 
 ![moodboard](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/a5037f83-55b7-460e-a0ac-35a2fbcaa640)
 
+***
+
 Styleguide
 
 ![styleguide](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/475c1c07-4865-4461-8fc3-8f7f554bb3ea)
 
+***
+
 # Opdrachten donderdag
 
-**Concept (goedgekeurd)**
-
 ***
+
+**Concept (goedgekeurd)**
 
 <img width="841" alt="Scherm­afbeelding 2023-11-03 om 23 09 34" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/2e0e1b79-405b-4868-9320-259608af5128">
 
@@ -142,8 +146,6 @@ _Animatie / interactie:_
 
 On scroll wordt eerst eerste cirkel opgelicht en toegelicht, daarna de tweede cirkel enz.
 
-***
-
 Grafiek 2: Wat de gevolgen van deze gevaren zijn
 
 _Soort grafiek:_
@@ -160,8 +162,6 @@ _Welke data heb ik nodig?_
 - Gevolgen oplichting en fraude (kwantitatief, ordinaal)
 - Gevolgen hacken (kwantitatief, ordinaal)
 - Gevolgen bedreiging en intimidatie (kwantitatief, ordinaal)
-
-***
 
 Grafiek 3: Wat de oorzaak van deze gevaren zijn
 
@@ -187,13 +187,9 @@ _Sunburst diagram_
 
 ![sunburst diagram](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/445301a7-8b3d-48cd-aa9c-4fb1e9e19325)
 
-***
-
 _Stacked bar chart_
 
 ![stacked bar chart](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/223fc438-a2ba-4763-851d-c64c4741af2c)
-
-***
 
 _Radar chart_
 
