@@ -1,4 +1,4 @@
-## Opdrachten dinsdag
+# Opdrachten dinsdag
 
 **Onderwerp eindopdracht**
 
@@ -103,7 +103,7 @@ Styleguide
 
 ![styleguide](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/475c1c07-4865-4461-8fc3-8f7f554bb3ea)
 
-## Opdrachten donderdag
+# Opdrachten donderdag
 
 **Concept (goedgekeurd)**
 
