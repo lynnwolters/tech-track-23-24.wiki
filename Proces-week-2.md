@@ -195,4 +195,5 @@ _Radar chart_
 
 **Wireframe design**
 
-![desktop](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/68025d33-9094-440b-9e74-c206378daeef)
+![desktop](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/32f82ab8-9b84-4fe0-8fb8-11655f1f3aba)
+
