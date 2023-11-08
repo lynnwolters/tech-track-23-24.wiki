@@ -8,3 +8,5 @@
 
 **Opdracht 1** (cursus d3 & cursus json api's en ajax)
 
+Example snippets of visualizations you've made during the assignments including a description whatever you learned, what was hard? what was easy? what was surprising? Reflect on these points. If you feel this is too easy, you can skip this and compensate it with Thursday
+
