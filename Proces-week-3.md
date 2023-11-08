@@ -6,8 +6,5 @@
 
 # Opdrachten dinsdag
 
-**Opdracht 1** (cursus d3)
+**Opdracht 1** (cursus d3 & cursus json api's en ajax)
 
-**Opdracht 2** (cursus json)
-
-**Opdracht 3** (dataset inladen project)
