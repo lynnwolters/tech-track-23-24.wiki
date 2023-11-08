@@ -199,5 +199,7 @@ _Radar chart_
 
 **Hi-fi design**
 
+Zoals je ziet, wijkt het officiële ontwerp iets af van de styleguide die ik had opgezet. Dit omdat ik merkte dat deze stijl veel lekkerder werkte dan de ander en beter bij de boodschap past. Daarnaast heb ik ten opzichte van het wireframe ook pop-ups ontworpen die verschijnen als je de website binnenkomt. Deze pop-ups, net als de tekst heeft nog niet de officiële content die er in hoort te staan. Ik wil namelijk graag artikelen / videos verwerken in de pop-ups zodat je een indruk krijgt in het begin. Dat komt nog dus, maar voor nu wil ik mij focussen op het bouwen van de grafieken!
+
 ![design](https://github.com/lynnwolters/tech-track-23-24/assets/47858242/c7cdf3d2-3d09-4fa6-860b-dd68dfe9bf8e)
 
