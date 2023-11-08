@@ -5,3 +5,5 @@ In de eerste week heb ik verschillende opdrachten uitgevoerd die betrekking hebb
 # Week 2
 
 Deze week heb ik een boiler plate voor mijn eindopdracht opgezet waarbij ik gebruik heb gemaakt van SvelteKit en D3. Hierover kregen wij les van Danny wat erg leerzaam was. Daarnaast heb ik alle data verder opgeschoond om de grafieken die ik bij mijn onderwerp had bedacht te plotten. Dit duurde best lang omdat ik een enorme dataset had en ik erg zat te prutsen met hoe ik de data op de correcte manier kon plotten. Het is uiteindelijk gelukt en daarna ben ik na gaan denken over de interactie / animatie per grafiek. De volgende stap is het officiële ontwerp voor mijn website afmaken en daarna beginnen met ontwikkelen!
+
+# Week 3
