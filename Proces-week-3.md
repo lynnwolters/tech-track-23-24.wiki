@@ -8,5 +8,5 @@
 
 **Opdracht 1** (cursus d3 & cursus json api's en ajax)
 
-Example snippets of visualizations you've made during the assignments including a description whatever you learned, what was hard? what was easy? what was surprising? Reflect on these points. If you feel this is too easy, you can skip this and compensate it with Thursday
+Ik heb beide cursussen voor de helft gedaan, dit omdat ik graag verder wil met mijn opdracht en ik al een aantal videos over deze onderwerpen had gezien. Ik ken de basics van d3 en fetchen van json data, dat is voor mij genoeg om vanuit daar verder te gaan. Ik vond de tutorials daarnaast goed te doen en ze waren ook super leerzaam. Ik liep eigenlijk nergens tegen aan. Verder vond ik het opvallend hoe 'makkelijk' d3 eigenlijk is. Ik had verwacht dat het ingewikkeld zou zijn maar de logica is erg duidelijk en begrijpelijk waardoor je weet wat je aan het doen bent.
 
