@@ -10,3 +10,8 @@
 
 Ik heb beide cursussen voor de helft gedaan, dit omdat ik graag verder wil met mijn opdracht en ik al een aantal videos over deze onderwerpen had gezien. Ik ken de basics van d3 en fetchen van json data, dat is voor mij genoeg om vanuit daar verder te gaan. Ik vond de tutorials daarnaast goed te doen en ze waren ook super leerzaam. Ik liep eigenlijk nergens tegen aan. Verder vond ik het opvallend hoe 'makkelijk' d3 eigenlijk is. Ik had verwacht dat het ingewikkeld zou zijn maar de logica is erg duidelijk en begrijpelijk waardoor je weet wat je aan het doen bent.
 
+# Opdrachten donderdag 
+
+**Opdracht 1** (barchart upgraden)
+
+**Opdracht 2** (database in project zetten)
