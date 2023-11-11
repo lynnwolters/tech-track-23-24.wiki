@@ -8,4 +8,4 @@ Deze week heb ik een boiler plate voor mijn eindopdracht opgezet waarbij ik gebr
 
 # Week 3
 
-Deze week heb ik mij verdiept in D3. Ik heb geleerd om een bar chart te maken die update op basis van je data, wat scales zijn in, assen en nog vele andere termen die handig zijn bij het visualiseren van data. Daarnaast heb ik de data in mijn project toegevoegd d.m.v. fetch API waardoor ik nu aan de slag kan met het visualiseren van mijn charts!
+Deze week heb ik mij verdiept in D3. Ik heb geleerd om een bar chart te maken die update op basis van je data, wat scales zijn in, assen en nog vele andere termen die handig zijn bij het visualiseren van data in D3. Daarnaast heb ik de data in mijn project toegevoegd d.m.v. fetch API waardoor ik nu aan de slag kan met het visualiseren van mijn charts!
