@@ -12,14 +12,10 @@ Ik heb beide cursussen voor de helft gedaan, dit omdat ik graag verder wil met m
 
 # Opdrachten donderdag 
 
-**Opdracht 1** (barchart upgraden)
-
-Lineaire schaal toegevoegd op basis van kleur.
+**Opdracht 1** (lineaire schaal toegevoegd op basis van kleur)
 
 <img width="1457" alt="Scherm­afbeelding 2023-11-11 om 14 35 46" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/61725820-b1b6-47b2-a3d7-1d128974610a">
 
-**Opdracht 2** (database in project zetten)
-
-Data d.m.v. fetch API in project toegevoegd, ready om nu de charts te maken!
+**Opdracht 2** (data d.m.v. fetch API in project toegevoegd, ready om nu de charts te maken!)
 
 <img width="1457" alt="Scherm­afbeelding 2023-11-11 om 23 33 46" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/e819b56b-1fda-4690-8cc6-605d80bd79dd">
