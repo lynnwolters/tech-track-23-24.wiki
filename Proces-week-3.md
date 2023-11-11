@@ -18,4 +18,5 @@ Lineaire schaal toegevoegd op basis van kleur.
 
 <img width="1457" alt="Scherm­afbeelding 2023-11-11 om 14 35 46" src="https://github.com/lynnwolters/tech-track-23-24/assets/47858242/61725820-b1b6-47b2-a3d7-1d128974610a">
 
+
 **Opdracht 2** (database in project zetten)
