@@ -9,3 +9,7 @@ Deze week heb ik een boiler plate voor mijn eindopdracht opgezet waarbij ik gebr
 # Week 3
 
 Deze week heb ik mij verdiept in D3. Ik heb geleerd om een bar chart te maken die update op basis van je data, wat scales en assen zijn en nog vele andere termen die handig zijn bij het visualiseren van data in D3. Daarnaast heb ik de data in mijn project toegevoegd d.m.v. fetch API waardoor ik nu aan de slag kan met het visualiseren van mijn charts!
+
+# Week 4
+
+Tijdens de vierde week ben ik begonnen met het maken van mijn charts in D3. Dit was een behoorlijke uitdaging omdat ik voor mijn charts flink was wiskunde nodig had en het erg lastig was om te bepalen welke structuur voor de data het beste was. Ik had als tip gekregen om eens te kijken naar oberservablehq.com en de charts op te zoeken die ik nodig had. Hierdoor kwam ik erachter welke data structuur ik nodig had om bijvoorbeeld de data in mijn sunburst diagram op een correcte manier te laten zien. Daarnaast kon ik experimenteren met de code van de sunburst diagram waardoor het mij uiteindelijk is gelukt om de chart in mijn eigen project te zetten. Zo doende ben heb ik alle drie de grafieken gevisualiseerd in D3 en de volgende stap is om de grafieken interactief te maken!
