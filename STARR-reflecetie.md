@@ -6,5 +6,5 @@ Ik ben begonnen met het uitwerken van het concept en ontwerp. Dit vond ik erg be
 
 Het resultaat is een complete interactieve datavisualisatie waar ik erg trots op ben. Hier en daar missen nog wat dingetjes die ik voor ogen had maar verder is het precies zoals mijn ontwerp geworden!
 
-De volgende als ik met D3 aan de slag ga wil ik minder moeilijke grafieken uit gaan werken. Ik had de lat te hoog voor mijzelf gelegd en ik wil die liever wat lager leggen zodat ik de volgende de opdracht helemaal af krijg en veel zelf kan schrijven.
+De volgende keer als ik met D3 aan de slag ga, wil ik minder moeilijke grafieken uit gaan werken. Ik had de lat te hoog voor mijzelf gelegd en ik wil die liever wat lager leggen zodat ik de volgende de opdracht helemaal af krijg en veel zelf kan schrijven.
 
