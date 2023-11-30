@@ -14,3 +14,9 @@ Datavisualisatie bouwen
 
 https://gsap.com/
 Animaties in website
+
+https://vercel.com/lynns-projects-73e3b98c
+Website online zetten
+
+[GitHub](https://github.com/)
+Code hosten
