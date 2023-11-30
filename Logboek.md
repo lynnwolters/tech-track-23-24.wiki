@@ -14,4 +14,6 @@ Deze week heb ik mij verdiept in D3. Ik heb geleerd om een bar chart te maken di
 
 Tijdens de vierde week ben ik begonnen met het maken van mijn charts in D3. Dit was een behoorlijke uitdaging omdat ik voor mijn charts flink was wiskunde nodig had en het erg lastig was om te bepalen welke structuur voor de data het beste was. Ik had als tip gekregen om eens te kijken naar [observablehq](https://observablehq.com/) en de charts op te zoeken die ik nodig had. Hierdoor kwam ik erachter welke data structuur ik nodig had om bijvoorbeeld de data in mijn sunburst diagram op een correcte manier te laten zien. Daarnaast kon ik experimenteren met de code van de sunburst diagram waardoor het mij uiteindelijk is gelukt om de chart in mijn eigen project te zetten. Zodoende ben heb ik alle drie de grafieken gevisualiseerd in D3 en de volgende stap is om de grafieken interactief te maken!
 
-# Week 5
+# Week 5 / Week 6
+
+In week 5 ben ik bezig gegaan met interactief maken van mijn grafieken. Bij de eerste grafiek heb ik dit gedaan door met GSAP een belangrijk stuk the highlighten on scroll en bij de tweede en derde grafieken met buttons die verschillende datasets tevoorschijn halen. Ik heb dit gedaan middels de filter methode waarbij ik specifieke data kon aanroepen. Daarnaast heb ik animaties toegevoegd die goed bij het thema passen en voor meer scrollytelling experience zorgen. Ook heb ik de tekst geschreven voor het verhaal en in mijn project gezet.
