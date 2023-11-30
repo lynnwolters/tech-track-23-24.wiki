@@ -1,4 +1,4 @@
-De afgelopen vijf weken ben ik bezig geweest met een visualisatie voor de minor information design - tech track. Ik heb deze opdracht zelfstandig gemaakt waarbij ik heb gezocht naar een interessante dataset, welk verhaal ik daar het best bij kon vertellen en hoe ik deze het beste kon visualiseren. 
+De afgelopen vijf weken ben ik bezig geweest met een visualisatie voor de minor information design tech-track. Ik heb deze opdracht zelfstandig gemaakt waarbij ik heb gezocht naar een interessante dataset, welk verhaal ik daar het best bij kon vertellen en hoe ik deze het beste kon visualiseren. 
 
 De taak was om een website/applicatie te bouwen waarin een of meerdere interactieve visualisaties in verwerkt zaten. De visualisaties moesten gebouwd worden met D3. Daarnaast moest je door middel van een JSON bestand of een API een eigen dataset verwerken in deze visualisaties.
 
