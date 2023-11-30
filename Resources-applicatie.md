@@ -1,4 +1,4 @@
-** Tools die ik heb gebruikt voor het bouwen van mijn website: **
+**Tools die ik heb gebruikt voor het bouwen van mijn website:**
 
 https://nodejs.org/en
 
